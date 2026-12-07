@@ -1,0 +1,10 @@
+<h1>{{ student?.name }}</h1>
+<p>Registration Number: {{ student?.registrationNb }}</p>
+<p>Courses:</p>
+<ul>
+    @for (course of courses; track course) {
+        <li>
+            {{ course.title }}
+        </li>
+    }
+</ul>

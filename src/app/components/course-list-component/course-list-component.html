@@ -1,0 +1,8 @@
+<h1>Course List</h1>
+<ul>
+    @for (course of courses; track course) {
+        <li>
+            {{ course.courseNb }} - {{ course.title }}
+        </li>
+    }
+</ul>

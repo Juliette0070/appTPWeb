@@ -1,0 +1,8 @@
+<h1>Student List</h1>
+<ul>
+    @for (student of students; track student.id) {
+        <li>
+            <a [href]="'/students/' + student.id">{{ student.name }}</a>
+        </li>
+    }
+</ul>
