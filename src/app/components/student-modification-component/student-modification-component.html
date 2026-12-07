@@ -1,0 +1,12 @@
+<h1>{{ student?.name }} / Modify</h1>
+<p>Registration Number: {{ student?.registrationNb }}</p>
+<p>Registration Number: <input type="text" name="registrationNb" id="registrationNb" value=""></p>
+<p>Courses:</p>
+<ul>
+    @for (course of courses; track course) {
+        <li>
+            {{ course.title }}
+        </li>
+    }
+</ul>
+<input type="button" value="valider">
